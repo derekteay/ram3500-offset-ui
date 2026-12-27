@@ -25,8 +25,12 @@ FW_VERSIONS_EXT = {
     ],
   },
   CAR.RAM_HD_5TH_GEN: {
+    (Ecu.combinationMeter, 0x742, None): [
+      b'68620919AC',
+    ],
     (Ecu.engine, 0x7e0, None): [
       b'52421332AG',
+      b'69421492AA',
     ],
   },
 }
