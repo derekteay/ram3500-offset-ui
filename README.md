@@ -1,3 +1,9 @@
+## Experimental RAM HD steering offset settings
+
+Based on the 2024 RAM 3500 fingerprint build `8cc11ca`. Open **Settings → Vehicle** with the ignition off. The default is 10° / 8°. Wider limits can delay a calibration warning and soft disengagement. Tested offline only. See the [settings and reset instructions](docs/RAM3500-OFFSET.md).
+
+The [custom installer](https://install.sunnypilot.ai/fork/derekteay/ram3500-offset-ui) follows the `ram3500-offset-ui` branch of `derekteay/sunnypilot`.
+
 ![](https://user-images.githubusercontent.com/47793918/233812617-beab2e71-57b9-479e-8bff-c3931347ca40.png)
 
 ## 🌞 What is sunnypilot?
